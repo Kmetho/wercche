@@ -8,7 +8,21 @@ export default function BlenderRender() {
         <h2 className={styles.heading}>blender renders</h2>
       </div>
       <div className={styles.kafelki}>
-      <Image
+        <Image
+          className={styles.pic}
+          src="https://64.media.tumblr.com/e38e04817bde4b239621583a6c8ddd13/a271d3371dd2be3f-ae/s2048x3072/12732a2a61685318ae227d752bdfba0bc3d8f15d.pnj"
+          width="500"
+          height="500"
+          alt=""
+        />
+        <Image
+          className={styles.pic}
+          src="https://64.media.tumblr.com/9d785c14daadf6f5e55167ca410577b4/edab3bd17fd3adcd-e7/s2048x3072/2c4d321ee2ff712d0c385cf4e9835bcad489c590.pnj"
+          width="500"
+          height="500"
+          alt=""
+        />
+        <Image
           className={styles.pic}
           src="https://64.media.tumblr.com/eacbf601b7d524ca304668b2f2075442/4ff18ae0e7491df2-62/s2048x3072/02e05d6b53bfabe2d8405d5266e81f516a9a055a.pnj"
           width="500"
